@@ -103,6 +103,9 @@ const hjPhoto = {
   planTableSituation: "/images/projects/hj/plan-table-situation.jpg",
   salleReception1: "/images/projects/hj/salle-reception-1.jpg",
   salleReception2: "/images/projects/hj/salle-reception-2.jpg",
+  // Nouveaux ajouts 2026-12-17 : décor d'accueil réception
+  urne: "/images/projects/hj/urne.jpg",
+  livreOr: "/images/projects/hj/livre-or.jpg",
 };
 
 const efImages = [
@@ -268,8 +271,9 @@ export const projects: Project[] = [
           hjPhoto.salleReception1,      // L6 — salle de réception vue large (ext. plein jour, grandes baies)
           hjPhoto.tableRectReception,   // L7 — table rect vue large (plein jour)
           hjPhoto.salleReception2,      // L8 — salle vue centerpiece
-          hjPhoto.tableRectReception2,  // L9 — table rect 2 (roses, ext. lumineux)
-          hjPhoto.tableMaries,          // L10 — table des mariés JOUR (crépuscule, chaud)
+          hjPhoto.livreOr,              // L9 — présentoir livre d'or (3ème depuis la fin)
+          hjPhoto.tableRectReception2,  // L10 — table rect 2 (roses, ext. lumineux)
+          hjPhoto.tableMaries,          // L11 — table des mariés JOUR (crépuscule, chaud)
         ],
         right: [
           hjPhoto.domaineDrone,         // R1 — vue aérienne drone du domaine : ouverture
@@ -283,8 +287,9 @@ export const projects: Project[] = [
           hjPhoto.papeterieTable,       // R7 — papeterie table (ext. clair encore)
           hjPhoto.numeroDeTable,        // R8 — numéro de table (ambient blanc)
           hjPhoto.menuTable,            // R9 — menu de table détail
-          hjPhoto.tableMaries2,         // R10 — table des mariés NUIT (ext. noir)
-          hjPhoto.couperGateau,         // R11 — couper le gâteau NUIT
+          hjPhoto.urne,                 // R10 — urne verte « Misaotra Tompoko » (sous menu de table)
+          hjPhoto.tableMaries2,         // R11 — table des mariés NUIT (ext. noir)
+          hjPhoto.couperGateau,         // R12 — couper le gâteau NUIT
         ],
       },
     ],
